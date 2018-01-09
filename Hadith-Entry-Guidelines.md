@@ -45,7 +45,7 @@ The hadith entry method on the HDP website requires users to modify [JSON](https
 - ```gradings``` : Is a list of objects that contain **three** attributes:
    - ```grader``` : The expert who graded the hadith.
    - ```rationale``` : Source of where the grading was taken from, along with any explanation around how the grading was reached by the expert.
-   - ```grading``` : The grading of the hadith, one of **mutawatir**, **sahih**, **hassan**, and **dhaeef** any other values (eg: mursal, etc..) will be rendered as weak on the front-end user interface.
+   - ```grading``` : The grading of the hadith, one of **mutawatir**, **sahih**, **hassan**, and **dhaeef**. **Note** that other values (eg: mursal, etc..) may be used, but they will be treated as dhaeef on the user interface.
 
 `
 
