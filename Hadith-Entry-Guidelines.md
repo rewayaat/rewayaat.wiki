@@ -20,7 +20,7 @@ The hadith entry method on the HDP website requires users to modify [JSON](https
  "gradings": [
     {
       "grader": "`Ilm al-Rijāl Expert #1",
-      "rationale": "Found in his book title, "`Ilm al-Rijāl Book" on page 74.",
+      "rationale": "Found in his book title, \"`Ilm al-Rijāl Book\" on page 74.",
       "grading": "hassan"
     }
   ]
