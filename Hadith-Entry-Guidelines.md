@@ -27,6 +27,13 @@ The hadith entry method on the HDP website requires users to modify [JSON](https
 }
 
 ```
+
+Which will have the following display on the user interface:
+![screen1](https://github.com/rewayaat/rewayaat/blob/master/rewayaat/src/main/resources/static/img/screen1.png?raw=true)
+
+When you click on the orange "hassan" label, you see the following:
+![screen2](https://github.com/rewayaat/rewayaat/blob/master/rewayaat/src/main/resources/static/img/screen2.png?raw=true)
+
 ## Explanation of the Key Value Pairs
 
 - ```book``` : The name of the book in which the hadith is found.
