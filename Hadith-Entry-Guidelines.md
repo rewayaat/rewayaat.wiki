@@ -17,8 +17,13 @@ The hadith entry method on the HDP website requires users to modify [JSON](https
   "notes": "Explanation or any important notes go here...",
   "arabic": " عن أبي الحسن موسى عليه السلام قال إن الله يقول إّني لم أغن  الغني لكرامٍة له عليَّ، ولم أفقر الفقير لهوان به علي؛ وهو مّما  ابتليت به الأغنياء بالققراء، ولولا الفقراء لم يستوجب الأغنياء  الجنة. ",
   "english": "Imam Kazim (a.s) said: “God the Almighty said: I did not make the rich ones rich for their honor near Me, and I did not make the poor ones poor for their humiliation near Me. Rather this is how I test the rich by the poor people. If there were no poor people, none of the rich people could be certified to go to Heaven.” ",
-  "gradings": [],
-  "related": []
+ "gradings": [
+    {
+      "grader": "`Ilm al-Rijāl Expert #1",
+      "rationale": "Found in his book title, \"`Ilm al-Rijāl Book\" on page 74.",
+      "grading": "hassan"
+    }
+  ]
 }
 
 ```
@@ -27,11 +32,20 @@ The hadith entry method on the HDP website requires users to modify [JSON](https
 - ```book``` : The name of the book in which the hadith is found.
 - ```number``` : The number of the hadith.
 - ```source``` : The primary source of the hadith.
-- ```part```: The part of the book in which this hadith is found.
-- ```edition``` : The edition of the book used to capture this hadith.
-- ```chapter``` : The chapter of the book in which this hadith is found.
-- ```publisher``` : This corresponds to the publish of the book in which this hadith was found.
-- ```section``` : This corresponds to the section of the book in which this hadith was found.
-- ```volume``` : If applicable, this corresponds to the volume of the book in which this hadith was found.
-- ```tags``` : A list of tags
+- ```part```: The part of the book in which the hadith is found.
+- ```edition``` : The edition of the book used to capture the hadith.
+- ```chapter``` : The chapter of the book in which the hadith is found.
+- ```publisher``` : The publisher of the book in which the hadith was found.
+- ```section``` : The section of the book in which the hadith was found.
+- ```volume``` : The volume of the book in which the hadith was found.
+- ```tags``` : A comma separated list of applicable tags that capture the hadith's content.
+- ```notes``` : A [markdown formatted](http://commonmark.org/help/) string that contains important notes about the hadith.
+- ```arabic``` : The Arabic text of the hadith.
+- ```english``` : The English text of the hadith.
+- ```gradings``` : Is a list of objects that contain **three** attributes:
+   - ```grader``` : The expert who graded the hadith.
+   - ```rationale``` : Source of where the grading was taken from, along with any explanation around how the grading was reached by the expert.
+   - ```grading``` : The grading of the hadith, one of **mutawatir**, **sahih**, **hassan**, and **dhaeef** any other values (eg: mursal, etc..) will be rendered as weak on the front-end user interface.
+
+`
 
