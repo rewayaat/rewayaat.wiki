@@ -1,4 +1,4 @@
-The hadith entry method on the HDP website requires users to modify [JSON](https://en.wikipedia.org/wiki/JSON#Example) documents. A JSON document is essentially a structured list of **key-value pairs**, which we use to *describe* our hadith. Please refer to the documentation below to get an understanding of how this structure works before modifying hadith.
+The hadith entry method on the HDP website requires users to modify [JSON](https://en.wikipedia.org/wiki/JSON#Example) documents. A JSON document is a structured list of **key-value pairs**, which we will use to *describe* our hadith. Please refer to the documentation below to get an understanding of how this structure works before modifying hadith.
 
  We start with a sample hadith represented as a JSON document below.
 
